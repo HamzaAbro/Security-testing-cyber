@@ -1,0 +1,8 @@
+# Security Best Practices Checklist
+
+✅ Validate all user inputs (prevent SQL Injection & XSS)  
+✅ Use HTTPS for secure data transmission  
+✅ Hash & salt passwords (bcrypt used)  
+✅ Enable authentication & authorization checks  
+✅ Keep dependencies updated  
+✅ Implement logging for critical events
